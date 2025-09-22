@@ -13,14 +13,14 @@ export default function Doing() {
 
   const doingTasks = tasks.filter((task) => task.status === "doing");
 
-    const handleDeleteTask = (id) => {
+  const handleDeleteTask = (id) => {
     setTasks(tasks.filter((task) => task.id !== id));
   };
 
   return (
     <div ref={setNodeRef} className="Doing-column">
       {doingTasks.map((task) => (
-        <Tasks key={task.id} {...task} onDelete={handleDeleteTask}/>
+        <Tasks key={task.id} {...task} onDelete={handleDeleteTask} />
       ))}
     </div>
   );

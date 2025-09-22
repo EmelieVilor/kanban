@@ -14,7 +14,7 @@ export default function Done() {
 
   const doneTasks = tasks.filter((task) => task.status === "done");
 
-      const handleDeleteTask = (id) => {
+  const handleDeleteTask = (id) => {
     setTasks(tasks.filter((task) => task.id !== id));
   };
 
